@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "gentimer",
+  "version": "1.0.0",
+  "name": "Licznik Generatorów",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.gentimer.GenTimer"] },
+  "depends": { "fabricloader": ">=0.16.10", "minecraft": "1.21.4", "fabric-api": "*" }
+}
